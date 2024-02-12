@@ -1,5 +1,7 @@
 Welcome to the ChadbourneSYS-265 wiki!
 
+Logs location: `/var/logs`
+
 Reference Pages:
  - [[IP Resource|0.0 IP Information]]
 
