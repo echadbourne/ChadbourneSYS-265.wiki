@@ -1,6 +1,7 @@
 Welcome to the ChadbourneSYS-265 wiki!
 
 Logs location: `/var/logs` - Remember that you can cat logs
+journalctl-xe - captures information about services, service log
 
 Reference Pages:
  - [[IP Resource|0.0 IP Information]]
