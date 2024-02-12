@@ -1,6 +1,6 @@
 Welcome to the ChadbourneSYS-265 wiki!
 
-Logs location: `/var/logs`
+Logs location: `/var/logs` - Remember that you can cat logs
 
 Reference Pages:
  - [[IP Resource|0.0 IP Information]]
