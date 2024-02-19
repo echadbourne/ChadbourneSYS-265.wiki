@@ -2,6 +2,7 @@ Welcome to the ChadbourneSYS-265 wiki!
 
 Reference Pages:
  - [[IP Resource|0.0 IP Information]]
+ - [[Log Info|0.1 Log Info]]
 
 Labs:
  - [[Lab 1.1: First Lab Prep|1.1 First Lab Prep]]
