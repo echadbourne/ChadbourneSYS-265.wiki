@@ -9,4 +9,4 @@ Labs:
  - [[Lab 2.1: Network Management SNMP|2.1 Network Management]]
  - [[Lab 4.1: Containerization|4.1 Containerization]]
  - [[Lab 6.1: Git and SSH|6.1 Git and Linux SSH]]
- - [[Lab 7.1: Automation|7.1 Automation]]
+ - [[Lab 7.1: Automation and Ansible|7.1 Automation and Ansible]]
